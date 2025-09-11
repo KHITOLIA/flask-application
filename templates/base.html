@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title if title else "Portfolio - Tushar" }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+    }
+    /* Background video full screen */
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+    /* Dark overlay for readability */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+  </style>
+</head>
+<body class="text-white font-sans">
+
+  <!-- Background video -->
+  <video autoplay muted loop playsinline class="video-bg">
+    <source src="https://cdn.pixabay.com/vimeo/452072386/waterfall-44232.mp4?width=1280&hash=394de8260e"/>
+  </video>
+  <div class="overlay"></div>
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-transparent backdrop-blur-md px-6 py-4 flex justify-between items-center">
+  <a href="{{ url_for('home') }}" class="text-2xl font-extrabold tracking-wide hover:text-red-400 scale-105 transition-transform animate-fadeIn delay-1000">Tushar TB</a>
+  <div class="space-x-6">
+    <a href="{{ url_for('home') }}" class="text-2xl font-extrabold tracking-wide hover:text-red-400 scale-105 transition-transform animate-fadeIn delay-1000">Home</a>
+    <a href="{{ url_for('projects') }}" class="text-2xl font-extrabold tracking-wide hover:text-red-400 scale-105 transition-transform animate-fadeIn delay-1000">Projects</a>
+    <a href="{{ url_for('about') }}" class="text-2xl font-extrabold tracking-wide hover:text-red-400 scale-105 transition-transform animate-fadeIn delay-1000">About</a>
+    <a href="{{ url_for('resume') }}" class="text-2xl font-extrabold tracking-wide hover:text-red-400 scale-105 transition-transform animate-fadeIn delay-1000">Resume</a>
+    <a href="{{ url_for('contact') }}" class="text-2xl font-extrabold tracking-wide hover:text-red-400 scale-105 transition-transform animate-fadeIn delay-1000">Contact</a>
+  </div>
+</nav>
+
+
+  <!-- Page Content -->
+  <main class="pt-24 pb-20 px-4">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="fixed bottom-0 left-0 w-full z-50 bg-transparent backdrop-blur-md text-center py-3 text-sm">
+    <p class="text-gray-300">&copy; {{ year }} Tushar TB | Built with Flask & TailwindCSS</p>
+  </footer>
+
+</body>
+</html>

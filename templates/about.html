@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="max-w-4xl mx-auto px-4 text-center z-10 relative">
+    <aside class="p-6 rounded-2xl border border-purple-200 drop-shadow-lg dark:border-purple-800 relative overflow-hidden hover:scale-105 transition-transform shadow-lg bg-gradient-to-tr from-purple-100 via-pink-50 to-red-50 dark:from-purple-800 dark:via-pink-900 dark:to-red-900">
+    <h1 class="text-4xl md:text-5xl font-extrabold mb-4 drop-shadow-lg">About Me</h1>
+    <div class="bg-overlay"></div>
+    <p class="text-lg md:text-xl mb-6 drop-shadow-md">Trainer & Gen-AI Expert. Passionate about Python, ML, Deep Learning, LLMs (RAG, LangChain, Ollama), and MLOps. Helping professionals learn and build AI solutions effectively.</p>
+  </div>
+
+<section class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="text-3xl font-extrabold mb-6 text-White-600">Skills & Expertise</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <aside class="p-6 rounded-2xl border border-purple-200 dark:border-purple-800 shadow-lg hover:scale-105 transition-transform bg-gradient-to-tr from-purple-50 via-pink-50 to-red-50 dark:from-purple-800 dark:via-pink-900 dark:to-red-900">
+      <h3 class="font-semibold text-lg mb-2">Programming & Scripting</h3>
+      <p>Python, SQL, Bash, JavaScript</p>
+    </aside>
+    <aside class="p-6 rounded-2xl border border-purple-200 dark:border-purple-800 shadow-lg hover:scale-105 transition-transform bg-gradient-to-tr from-purple-50 via-pink-50 to-red-50 dark:from-purple-800 dark:via-pink-900 dark:to-red-900">
+      <h3 class="font-semibold text-lg mb-2">Machine Learning & AI</h3>
+      <p>ML, DL, NLP, LLMs, RAG, LangChain, Ollama</p>
+    </aside>
+    <aside class="p-6 rounded-2xl border border-purple-200 dark:border-purple-800 shadow-lg hover:scale-105 transition-transform bg-gradient-to-tr from-purple-50 via-pink-50 to-red-50 dark:from-purple-800 dark:via-pink-900 dark:to-red-900">
+      <h3 class="font-semibold text-lg mb-2">Tools & Deployment</h3>
+      <p>Flask, FastAPI, Streamlit, Docker, Git, AWS, GCP</p>
+    </aside>
+  </div>
+</section>
+
+{% endblock %}
